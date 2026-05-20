@@ -1,0 +1,21 @@
+[project]
+name = "comfyui-uscg-civitai"
+version = "0.1.0"
+description = "Optional companion to ComfyUI-Ultimate-Auto-Sampler-Config-Grid-Testing-Suite. Looks up model and LoRA metadata (including trigger words) from the CivitAI API."
+authors = [{ name = "Jason Hoku" }]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/JasonHoku/ComfyUI-USCG-CivitAI"
+
+[tool.comfy]
+PublisherId = "jasonhoku"
+DisplayName = "USCG CivitAI"
+Icon = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
